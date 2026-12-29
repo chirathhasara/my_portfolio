@@ -19,7 +19,7 @@ export const profile = {
   email: 'chirathhasara2001@gmail.com',
   github: 'https://github.com/chirathhasara',
   linkedin: 'https://www.linkedin.com/in/chirath-hasara-26692b2a1',
-  cvUrl: '/Chirath-Hasara-CV.pdf',
+  cvUrl: `${import.meta.env.BASE_URL}Chirath-Hasara-CV.pdf`,
 } as const
 
 export interface EducationItem {

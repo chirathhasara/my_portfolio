@@ -126,7 +126,7 @@ export function Hero() {
             >
               <div className="relative overflow-hidden rounded-xl border border-ocean-border/60 bg-ocean-deep">
                 <img
-                  src="/images/hero-ocean-mesh.svg"
+                  src={`${import.meta.env.BASE_URL}images/hero-ocean-mesh.svg`}
                   alt="Abstract Midnight Ocean layered software architecture visualization"
                   className="aspect-[4/3] w-full object-cover"
                 />

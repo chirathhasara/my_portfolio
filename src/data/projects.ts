@@ -39,7 +39,7 @@ export const projects: Project[] = [
       'PostgreSQL',
       'MySQL',
     ],
-    image: '/projects/e-invoicing.svg',
+    image: `${import.meta.env.BASE_URL}projects/e-invoicing.svg`,
     imageAlt: 'Electronic invoicing verification and API workflow visualization',
     note: 'Enterprise project — private repository.',
   },
@@ -56,7 +56,7 @@ export const projects: Project[] = [
       'Architecture, agent roles, and technical stack documentation currently being finalized.',
     ],
     stack: ['Agentic AI', 'LLMs'],
-    image: '/projects/support-ticket-ai.jpg',
+    image: `${import.meta.env.BASE_URL}projects/support-ticket-ai.jpg`,
     imageAlt: 'Agentic AI support ticket routing network visualization',
   },
   {
@@ -72,7 +72,7 @@ export const projects: Project[] = [
       'Targets AI-assisted software planning and collaborative development workflows.',
     ],
     stack: ['Multi-Agent Systems', 'Agentic AI', 'LLMs'],
-    image: '/projects/agent-team.jpg',
+    image: `${import.meta.env.BASE_URL}projects/agent-team.jpg`,
     imageAlt: 'Multi-agent AI software engineering collaboration visualization',
   },
   {
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       'Designed for data-driven operational decision support.',
     ],
     stack: ['Laravel', 'React', 'Flask', 'MySQL'],
-    image: '/projects/supplynet-x.svg',
+    image: `${import.meta.env.BASE_URL}projects/supplynet-x.svg`,
     imageAlt: 'SupplyNet X logistics and forecasting analytics visualization',
   },
   {
@@ -106,7 +106,7 @@ export const projects: Project[] = [
       'Contributed across frontend development, backend development, and database design.',
     ],
     stack: ['Laravel', 'React', 'MySQL', 'Zoom'],
-    image: '/projects/find-a-lawyer.jpg',
+    image: `${import.meta.env.BASE_URL}projects/find-a-lawyer.jpg`,
     imageAlt: 'Online legal consultation and video appointment platform visualization',
   },
 ]

@@ -21,7 +21,7 @@ export const researchItems: ResearchItem[] = [
     status: 'In progress',
     summary:
       'An ongoing research project focused on designing and evaluating a dynamic array data structure that adapts its resizing behavior using predictive techniques to balance time performance and memory efficiency.',
-    image: '/images/research-dynamic-array.svg',
+    image: `${import.meta.env.BASE_URL}images/research-dynamic-array.svg`,
     imageAlt: 'Adaptive dynamic array growth curve and Bayesian optimization visualization',
     topics: [
       'Capacity-aware growth strategies',
