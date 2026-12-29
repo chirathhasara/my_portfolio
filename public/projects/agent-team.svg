@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="teamGlow" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#071A2B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#071A2B" />
+  <rect width="800" height="450" fill="url(#teamGlow)" />
+
+  <!-- Outer collaboration orbit -->
+  <circle cx="400" cy="225" r="145" stroke="#25465B" stroke-width="1.5" stroke-dasharray="6 6" />
+  <circle cx="400" cy="225" r="95" stroke="#06B6D4" stroke-opacity="0.3" stroke-width="1" />
+
+  <!-- Agent-to-agent conversation lines -->
+  <g stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.8">
+    <line x1="255" y1="225" x2="400" y2="80" />
+    <line x1="400" y1="80" x2="545" y2="225" />
+    <line x1="545" y1="225" x2="400" y2="370" />
+    <line x1="400" y1="370" x2="255" y2="225" />
+    <line x1="255" y1="225" x2="545" y2="225" stroke-opacity="0.35" stroke-dasharray="4 4" />
+    <line x1="400" y1="80" x2="400" y2="370" stroke-opacity="0.35" stroke-dasharray="4 4" />
+  </g>
+
+  <!-- Central crystalline architecture core -->
+  <g transform="translate(400 225)">
+    <polygon points="0,-42 36,-20 36,20 0,42 -36,20 -36,-20" fill="#16354B" stroke="#22D3EE" stroke-width="2" />
+    <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#06B6D4" fill-opacity="0.3" stroke="#22D3EE" stroke-width="1.2" />
+    <circle r="6" fill="#F0FDFA" />
+  </g>
+
+  <!-- 4 Specialized Agent Nodes -->
+  <g fill="#102C42" stroke="#22D3EE" stroke-width="2">
+    <circle cx="400" cy="80" r="24" />
+    <circle cx="545" cy="225" r="24" />
+    <circle cx="400" cy="370" r="24" />
+    <circle cx="255" cy="225" r="24" />
+  </g>
+  <g fill="#22D3EE">
+    <circle cx="400" cy="80" r="7" />
+    <circle cx="545" cy="225" r="7" />
+    <circle cx="400" cy="370" r="7" />
+    <circle cx="255" cy="225" r="7" />
+  </g>
+
+  <!-- Message pulses -->
+  <circle cx="328" cy="152" r="4" fill="#F0FDFA" />
+  <circle cx="472" cy="152" r="4" fill="#22D3EE" />
+  <circle cx="472" cy="298" r="4" fill="#F0FDFA" />
+  <circle cx="328" cy="298" r="4" fill="#22D3EE" />
+</svg>

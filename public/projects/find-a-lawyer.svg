@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="lawGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#071A2B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#071A2B" />
+  <rect width="800" height="450" fill="url(#lawGlow)" />
+
+  <!-- Main Glass Consultation Window -->
+  <rect x="120" y="75" width="420" height="290" rx="16" fill="#102C42" stroke="#25465B" stroke-width="1.5" />
+  <!-- Window header bar -->
+  <path d="M120 115 H540" stroke="#25465B" stroke-width="1" />
+  <circle cx="146" cy="95" r="5" fill="#25465B" />
+  <circle cx="164" cy="95" r="5" fill="#25465B" />
+  <circle cx="182" cy="95" r="5" fill="#22D3EE" />
+
+  <!-- Geometric Scales Motif inside Video Frame -->
+  <g transform="translate(330 225)" stroke="#22D3EE" stroke-width="2" stroke-linecap="round">
+    <line x1="0" y1="-55" x2="0" y2="48" />
+    <line x1="-26" y1="48" x2="26" y2="48" />
+    <line x1="-68" y1="-34" x2="68" y2="-34" />
+    <path d="M-68 -34 L-88 8 H-48 Z" fill="#06B6D4" fill-opacity="0.18" />
+    <path d="M68 -34 L48 8 H88 Z" fill="#06B6D4" fill-opacity="0.18" />
+    <circle cx="0" cy="-34" r="5" fill="#F0FDFA" />
+  </g>
+
+  <!-- Floating Calendar / Booking Card -->
+  <rect x="490" y="140" width="195" height="215" rx="14" fill="#16354B" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.5" />
+  <rect x="514" y="165" width="90" height="9" rx="4.5" fill="#22D3EE" />
+  <!-- Calendar grid -->
+  <g fill="#102C42" stroke="#25465B">
+    <rect x="514" y="192" width="32" height="28" rx="6" />
+    <rect x="556" y="192" width="32" height="28" rx="6" />
+    <rect x="598" y="192" width="32" height="28" rx="6" />
+    <rect x="640" y="192" width="24" height="28" rx="6" />
+    <rect x="514" y="230" width="32" height="28" rx="6" />
+    <rect x="556" y="230" width="32" height="28" rx="6" fill="#06B6D4" fill-opacity="0.35" stroke="#22D3EE" />
+    <rect x="598" y="230" width="32" height="28" rx="6" />
+    <rect x="640" y="230" width="24" height="28" rx="6" />
+  </g>
+  <!-- Confirmed button bar -->
+  <rect x="514" y="295" width="148" height="32" rx="8" fill="#06B6D4" fill-opacity="0.22" stroke="#22D3EE" stroke-opacity="0.75" />
+</svg>

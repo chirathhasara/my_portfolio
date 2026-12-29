@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="resGlow" cx="62%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#071A2B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="curveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#16354B" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" fill="#071A2B" />
+  <rect width="960" height="540" fill="url(#resGlow)" />
+
+  <!-- Coordinate grid -->
+  <g stroke="#25465B" stroke-opacity="0.38" stroke-width="1">
+    <path d="M80 90 H880 M80 165 H880 M80 240 H880 M80 315 H880 M80 390 H880 M80 465 H880" />
+    <path d="M80 90 V465 M213 90 V465 M346 90 V465 M480 90 V465 M613 90 V465 M746 90 V465 M880 90 V465" />
+  </g>
+
+  <!-- Axes -->
+  <path d="M80 75 V465 H900" stroke="#94A3B8" stroke-opacity="0.5" stroke-width="1.5" />
+
+  <!-- Adaptive capacity blocks -->
+  <g fill="url(#barGrad)" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1">
+    <rect x="110" y="425" width="46" height="40" rx="4" />
+    <rect x="180" y="390" width="54" height="75" rx="4" />
+    <rect x="260" y="345" width="64" height="120" rx="4" />
+    <rect x="355" y="290" width="76" height="175" rx="4" />
+    <rect x="465" y="230" width="90" height="235" rx="4" />
+    <rect x="590" y="175" width="106" height="290" rx="4" />
+    <rect x="730" y="128" width="118" height="337" rx="4" />
+  </g>
+
+  <!-- Standard 2x geometric growth reference (dashed) -->
+  <path
+    d="M110 440 L213 405 L346 335 L480 240 L613 130 L746 85"
+    stroke="#94A3B8"
+    stroke-opacity="0.5"
+    stroke-width="2"
+    stroke-dasharray="7 7"
+    fill="none"
+  />
+
+  <!-- Predictive hybrid growth curve -->
+  <path
+    d="M110 432 C 210 412, 310 355, 430 285 C 550 215, 670 160, 845 118 L 845 465 L 110 465 Z"
+    fill="url(#curveFill)"
+  />
+  <path
+    d="M110 432 C 210 412, 310 355, 430 285 C 550 215, 670 160, 845 118"
+    stroke="#22D3EE"
+    stroke-width="3"
+    stroke-linecap="round"
+    fill="none"
+  />
+
+  <!-- Bayesian optimization contour target -->
+  <g transform="translate(650 175)">
+    <ellipse rx="68" ry="34" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.2" fill="none" />
+    <ellipse rx="42" ry="20" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.2" fill="none" />
+    <circle r="7" fill="#22D3EE" />
+    <circle r="3" fill="#F0FDFA" />
+  </g>
+
+  <!-- Sample points along curve -->
+  <g fill="#F0FDFA" stroke="#06B6D4" stroke-width="2.5">
+    <circle cx="133" cy="427" r="4.5" />
+    <circle cx="292" cy="364" r="4.5" />
+    <circle cx="430" cy="285" r="5" />
+    <circle cx="565" cy="208" r="5" />
+    <circle cx="790" cy="130" r="5.5" />
+  </g>
+</svg>

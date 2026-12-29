@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="tkGlow" cx="45%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#071A2B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#071A2B" />
+  <rect width="800" height="450" fill="url(#tkGlow)" />
+
+  <!-- Routing splines -->
+  <g stroke="#22D3EE" stroke-width="2" fill="none" stroke-opacity="0.65">
+    <path d="M180 225 C 260 225, 290 225, 360 225" />
+    <path d="M440 225 C 510 225, 530 120, 610 120" />
+    <path d="M440 225 C 510 225, 530 225, 610 225" />
+    <path d="M440 225 C 510 225, 530 330, 610 330" />
+  </g>
+
+  <!-- Incoming Ticket Stack -->
+  <g transform="translate(75 170)">
+    <rect x="12" y="-12" width="110" height="110" rx="12" fill="#102C42" stroke="#25465B" />
+    <rect width="110" height="110" rx="12" fill="#16354B" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.5" />
+    <rect x="18" y="24" width="46" height="8" rx="4" fill="#22D3EE" />
+    <rect x="18" y="44" width="74" height="6" rx="3" fill="#94A3B8" fill-opacity="0.45" />
+    <rect x="18" y="60" width="60" height="6" rx="3" fill="#94A3B8" fill-opacity="0.45" />
+    <rect x="18" y="80" width="40" height="12" rx="6" fill="#06B6D4" fill-opacity="0.25" />
+  </g>
+
+  <!-- Central Agentic Router Hub -->
+  <g transform="translate(400 225)">
+    <circle r="64" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 6" />
+    <circle r="44" fill="#102C42" stroke="#22D3EE" stroke-width="2" />
+    <polygon points="0,-20 18,0 0,20 -18,0" fill="#06B6D4" fill-opacity="0.35" stroke="#22D3EE" stroke-width="1.5" />
+    <circle r="6" fill="#F0FDFA" />
+  </g>
+
+  <!-- Specialized Agent Nodes -->
+  <g transform="translate(610 90)">
+    <rect width="125" height="60" rx="12" fill="#16354B" stroke="#06B6D4" stroke-opacity="0.7" stroke-width="1.5" />
+    <circle cx="26" cy="30" r="10" fill="#22D3EE" fill-opacity="0.3" stroke="#22D3EE" />
+    <rect x="46" y="21" width="58" height="7" rx="3.5" fill="#F0FDFA" fill-opacity="0.8" />
+    <rect x="46" y="35" width="42" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.5" />
+  </g>
+
+  <g transform="translate(610 195)">
+    <rect width="125" height="60" rx="12" fill="#16354B" stroke="#22D3EE" stroke-width="1.8" />
+    <circle cx="26" cy="30" r="10" fill="#22D3EE" fill-opacity="0.45" stroke="#22D3EE" />
+    <rect x="46" y="21" width="60" height="7" rx="3.5" fill="#F0FDFA" fill-opacity="0.9" />
+    <rect x="46" y="35" width="48" height="5" rx="2.5" fill="#22D3EE" fill-opacity="0.7" />
+  </g>
+
+  <g transform="translate(610 300)">
+    <rect width="125" height="60" rx="12" fill="#16354B" stroke="#06B6D4" stroke-opacity="0.7" stroke-width="1.5" />
+    <circle cx="26" cy="30" r="10" fill="#22D3EE" fill-opacity="0.3" stroke="#22D3EE" />
+    <rect x="46" y="21" width="54" height="7" rx="3.5" fill="#F0FDFA" fill-opacity="0.8" />
+    <rect x="46" y="35" width="38" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.5" />
+  </g>
+</svg>

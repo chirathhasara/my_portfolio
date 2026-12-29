@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="invGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#071A2B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cardSurface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E4663" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#102C42" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#071A2B" />
+  <rect width="800" height="450" fill="url(#invGlow)" />
+  <g stroke="#25465B" stroke-opacity="0.3" stroke-width="1">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800" />
+    <path d="M160 0 V450 M320 0 V450 M480 0 V450 M640 0 V450" />
+  </g>
+
+  <!-- Pipeline connection track -->
+  <path d="M135 225 H665" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 6" />
+
+  <!-- Left Invoice Document Card -->
+  <rect x="75" y="135" width="165" height="180" rx="14" fill="url(#cardSurface)" stroke="#25465B" stroke-width="1.5" />
+  <rect x="98" y="160" width="60" height="10" rx="5" fill="#22D3EE" fill-opacity="0.85" />
+  <rect x="98" y="185" width="118" height="7" rx="3.5" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="98" y="202" width="96" height="7" rx="3.5" fill="#94A3B8" fill-opacity="0.35" />
+  <rect x="98" y="228" width="118" height="1" fill="#25465B" />
+  <rect x="98" y="245" width="70" height="8" rx="4" fill="#94A3B8" fill-opacity="0.4" />
+  <rect x="98" y="264" width="118" height="24" rx="6" fill="#06B6D4" fill-opacity="0.18" stroke="#06B6D4" stroke-opacity="0.5" />
+
+  <!-- Center Verification Shield / PEPPOL Ring -->
+  <g transform="translate(400 225)">
+    <circle r="76" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="5 5" />
+    <circle r="56" fill="#102C42" stroke="#22D3EE" stroke-width="2" />
+    <circle r="40" fill="#06B6D4" fill-opacity="0.16" />
+    <path d="M-16 2 L-4 14 L18 -12" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Right API / Ledger Node -->
+  <rect x="560" y="135" width="165" height="180" rx="14" fill="url(#cardSurface)" stroke="#06B6D4" stroke-opacity="0.65" stroke-width="1.5" />
+  <circle cx="592" cy="170" r="10" fill="#22D3EE" fill-opacity="0.25" stroke="#22D3EE" stroke-width="1.5" />
+  <rect x="614" y="165" width="84" height="9" rx="4.5" fill="#F0FDFA" fill-opacity="0.75" />
+  <rect x="582" y="200" width="120" height="22" rx="6" fill="#071A2B" stroke="#25465B" />
+  <rect x="582" y="232" width="120" height="22" rx="6" fill="#071A2B" stroke="#25465B" />
+  <rect x="582" y="264" width="120" height="22" rx="6" fill="#06B6D4" fill-opacity="0.2" stroke="#22D3EE" stroke-opacity="0.6" />
+
+  <!-- Glowing transit pulses -->
+  <circle cx="295" cy="225" r="5" fill="#22D3EE" />
+  <circle cx="505" cy="225" r="5" fill="#22D3EE" />
+</svg>

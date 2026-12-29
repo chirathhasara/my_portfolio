@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <radialGradient id="supGlow" cx="65%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#071A2B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="forecastFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#071A2B" />
+  <rect width="800" height="450" fill="url(#supGlow)" />
+
+  <!-- Grid -->
+  <g stroke="#25465B" stroke-opacity="0.3" stroke-width="1">
+    <path d="M60 90 H740 M60 175 H740 M60 260 H740 M60 345 H740" />
+    <path d="M180 60 V380 M340 60 V380 M500 60 V380 M660 60 V380" />
+  </g>
+
+  <!-- Forecasting waveform -->
+  <path
+    d="M70 330 C 160 315, 220 260, 310 245 C 400 230, 450 170, 540 165 C 620 160, 670 115, 735 100 L 735 360 L 70 360 Z"
+    fill="url(#forecastFill)"
+  />
+  <path
+    d="M70 330 C 160 315, 220 260, 310 245 C 400 230, 450 170, 540 165 C 620 160, 670 115, 735 100"
+    stroke="#22D3EE"
+    stroke-width="2.5"
+    fill="none"
+  />
+
+  <!-- Supply chain stage nodes (Supplier -> Warehouse -> Production -> Branch) -->
+  <g>
+    <rect x="85" y="295" width="76" height="44" rx="10" fill="#16354B" stroke="#22D3EE" stroke-opacity="0.65" />
+    <rect x="260" y="220" width="84" height="44" rx="10" fill="#16354B" stroke="#22D3EE" stroke-opacity="0.75" />
+    <rect x="455" y="148" width="84" height="44" rx="10" fill="#16354B" stroke="#22D3EE" stroke-width="1.8" />
+    <rect x="635" y="95" width="84" height="44" rx="10" fill="#16354B" stroke="#22D3EE" stroke-width="2" />
+  </g>
+
+  <!-- Inner bars inside stage cards -->
+  <g fill="#22D3EE" fill-opacity="0.75">
+    <rect x="101" y="313" width="44" height="7" rx="3.5" />
+    <rect x="276" y="238" width="52" height="7" rx="3.5" />
+    <rect x="471" y="166" width="52" height="7" rx="3.5" />
+    <rect x="651" y="113" width="52" height="7" rx="3.5" />
+  </g>
+
+  <!-- Anomaly detection radar ping -->
+  <g transform="translate(500 170)">
+    <circle r="36" stroke="#22D3EE" stroke-opacity="0.3" stroke-width="1.5" />
+    <circle r="54" stroke="#22D3EE" stroke-opacity="0.15" stroke-width="1" />
+  </g>
+</svg>
