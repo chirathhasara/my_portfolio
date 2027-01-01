@@ -19,7 +19,7 @@ export const profile = {
   email: 'chirathhasara2001@gmail.com',
   github: 'https://github.com/chirathhasara',
   linkedin: 'https://www.linkedin.com/in/chirath-hasara-26692b2a1',
-  cvUrl: `${import.meta.env.BASE_URL}Chirath-Hasara-CV.pdf`,
+  cvUrl: `${import.meta.env.BASE_URL}Chirath_Hasara_CV.pdf`,
 } as const
 
 export interface EducationItem {
@@ -54,6 +54,18 @@ export interface CredentialItem {
 }
 
 export const certifications: CredentialItem[] = [
+  {
+    title: 'ICCMM 2026 — Conference Certificate',
+    organization: 'International Conference on Mathematics and Mathematical Sciences',
+    year: '2026',
+    details: 'Certificate of conference participation and research involvement at ICCMM 2026.',
+  },
+  {
+    title: 'ICATC 2026 — Conference Certificate',
+    organization: 'International Conference on Advances in Technology and Computing',
+    year: '2026',
+    details: 'Certificate of conference participation and research involvement at ICATC 2026.',
+  },
   {
     title: 'Agile and Scrum Fundamentals Certificate',
     organization: 'Udemy',

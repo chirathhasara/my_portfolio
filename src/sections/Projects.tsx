@@ -69,25 +69,28 @@ export function Projects() {
           </Reveal>
         </div>
 
-        <motion.div layout className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <motion.div layout className="grid gap-6 md:grid-cols-2">
           <AnimatePresence mode="popLayout">
-            {filtered.map((project, idx) => (
-              <motion.div
-                key={project.id}
-                layout
-                initial={{ opacity: 0, scale: 0.96, y: 14 }}
-                animate={{ opacity: 1, scale: 1, y: 0 }}
-                exit={{ opacity: 0, scale: 0.95 }}
-                transition={{ duration: 0.28, delay: idx * 0.04 }}
-                className={
-                  activeFilter === 'All' && idx === 0
-                    ? 'md:col-span-2 lg:col-span-2'
-                    : ''
-                }
-              >
-                <ProjectCard project={project} onInspect={setSelectedProject} />
-              </motion.div>
-            ))}
+            {filtered.map((project, idx) => {
+              const isFeatured = activeFilter === 'All' && idx === 0
+              return (
+                <motion.div
+                  key={project.id}
+                  layout
+                  initial={{ opacity: 0, scale: 0.96, y: 14 }}
+                  animate={{ opacity: 1, scale: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={{ duration: 0.28, delay: idx * 0.04 }}
+                  className={isFeatured ? 'md:col-span-2' : ''}
+                >
+                  <ProjectCard
+                    project={project}
+                    featured={isFeatured}
+                    onInspect={setSelectedProject}
+                  />
+                </motion.div>
+              )
+            })}
           </AnimatePresence>
         </motion.div>
       </div>

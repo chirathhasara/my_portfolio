@@ -124,19 +124,30 @@ export function Hero() {
               transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
               className="relative rounded-2xl border border-ocean-border/90 bg-ocean-card/70 p-3 shadow-[0_24px_70px_-20px_rgba(6,182,212,0.28)] backdrop-blur-xl"
             >
-              <div className="relative overflow-hidden rounded-xl border border-ocean-border/60 bg-ocean-deep">
-                <img
-                  src={`${import.meta.env.BASE_URL}images/hero-ocean-mesh.svg`}
-                  alt="Abstract Midnight Ocean layered software architecture visualization"
-                  className="aspect-[4/3] w-full object-cover"
+              <div className="relative overflow-hidden rounded-xl border border-ocean-border/60 bg-gradient-to-b from-ocean-navy via-ocean-deep to-ocean-deep">
+                {/* Subtle studio-lit cyan halo behind portrait */}
+                <div
+                  aria-hidden="true"
+                  className="bg-ocean-grid pointer-events-none absolute inset-0 opacity-40"
                 />
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ocean-deep/90 via-transparent to-transparent"
+                  className="pointer-events-none absolute left-1/2 top-1/3 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-primary/25 blur-3xl"
+                />
+
+                <img
+                  src={`${import.meta.env.BASE_URL}images/profile.png`}
+                  alt="Chirath Hasara — Software Engineer"
+                  className="relative z-10 mx-auto aspect-[4/4.3] w-full object-contain object-bottom pt-4 drop-shadow-[0_14px_30px_rgba(6,182,212,0.22)]"
+                />
+
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 z-20 h-32 bg-gradient-to-t from-ocean-deep via-ocean-deep/75 to-transparent"
                 />
 
                 {/* Overlay Floating Stack Chips */}
-                <div className="absolute inset-x-3 bottom-3 flex flex-wrap gap-2">
+                <div className="absolute inset-x-3 bottom-3 z-30 flex flex-wrap gap-2">
                   {floatingBadges.map(({ icon: Icon, label }) => (
                     <span
                       key={label}

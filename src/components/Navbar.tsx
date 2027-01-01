@@ -101,10 +101,10 @@ export function Navbar() {
         <div className="hidden items-center md:flex">
           <a
             href={profile.cvUrl}
-            download
-            className="inline-flex items-center gap-1.5 rounded-full border border-cyan-primary/60 bg-cyan-primary/10 px-4 py-1.5 text-xs font-semibold text-cyan-bright transition hover:bg-cyan-primary hover:text-ocean-deep hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-bright"
+            download="Chirath_Hasara_CV.pdf"
+            className="inline-flex items-center gap-1.5 rounded-full border border-cyan-primary/60 bg-cyan-primary/10 px-4 py-2 text-sm font-semibold text-cyan-bright transition hover:bg-cyan-primary hover:text-ocean-deep hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-bright"
           >
-            <Download className="h-3.5 w-3.5" aria-hidden="true" />
+            <Download className="h-4 w-4" aria-hidden="true" />
             Download CV
           </a>
         </div>
@@ -156,11 +156,11 @@ export function Navbar() {
               })}
               <a
                 href={profile.cvUrl}
-                download
+                download="Chirath_Hasara_CV.pdf"
                 onClick={() => setMobileOpen(false)}
-                className="mt-3 inline-flex w-fit items-center gap-2 rounded-full border border-cyan-primary/60 bg-cyan-primary/10 px-4 py-2 text-xs font-semibold text-cyan-bright transition hover:bg-cyan-primary hover:text-ocean-deep"
+                className="mt-3 inline-flex w-fit items-center gap-2 rounded-full border border-cyan-primary/60 bg-cyan-primary/10 px-4 py-2 text-sm font-semibold text-cyan-bright transition hover:bg-cyan-primary hover:text-ocean-deep"
               >
-                <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                <Download className="h-4 w-4" aria-hidden="true" />
                 Download CV
               </a>
             </div>
